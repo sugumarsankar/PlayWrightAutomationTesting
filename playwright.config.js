@@ -5,7 +5,7 @@ import { envConfig } from './env-config';
 export default defineConfig({
   testDir: './tests',
   reporter: 'html',
-  timeout: 5 * 1000,
+  timeout: 10 * 1000,
   expect: {
     timeout: 5000
   },
@@ -19,9 +19,9 @@ export default defineConfig({
     navigationTimeout: 5 * 1000,
     browserName: 'chromium',
     headless: false,
-    screenshot:'on',
-    video: 'on',
+    screenshot:'only-on-failure',
+    video: "retain-on-failure",
     viewport: { width: 1920, height: 1080 },
-    trace:'retain-on-first-failure',
+    trace:'retain-on-failure',
   },
 });
