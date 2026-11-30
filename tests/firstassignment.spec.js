@@ -1,7 +1,7 @@
 const {test,expect} = require('@playwright/test');
-const { loginHelper } = require('../helper/loginhelper.js');
+const { loginHelper } = require('./helper/loginhelper.js');
 const {faker} = require('@faker-js/faker');
-const {futureDateValue} = require('../helper/datehelper.js');
+const {futureDateValue} = require('./helper/datehelper.js');
 const { parse } = require('node:path');
 
 const eventName= `Test Event ${Date.now()}`;
