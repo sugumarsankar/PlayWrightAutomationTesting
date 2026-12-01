@@ -7,12 +7,12 @@ export default defineConfig({
   reporter: 'html',
   timeout: 10 * 1000,
   expect: {
-    timeout: 5000
+    timeout: 5 * 1000
   },
-  fullyParallel: true,
+  fullyParallel: false,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 2 : 0,
-  workers: process.env.CI ? 1 : 2,
+  workers: process.env.CI ? 1 : 0,
   use: {
     baseURL: envConfig.url,
     actionTimeout: 5 * 1000,
